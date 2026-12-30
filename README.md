@@ -3,11 +3,13 @@
 An English course for complete beginners: 73 lessons in 6 levels, flashcards that repeat what you forget, quizzes, and progress tracking.
 Menus and translations: Spanish, Filipino, Portuguese, French, Indonesian, Arabic.
 
+**Open the app: https://jasperolino.github.io/bit-by-bit-english/**
+
 ## Use it
 
 - **Quickest:** run `npm install` and `npm run build` once, then double-click `dist/index.html`. The whole app is in that one file.
 - **For developers:** `npm install`, then `npm start` (finished app) or `npm run dev` (while editing).
-- **For everyone else:** upload the `dist` folder to any web host with https. It can then be added to a phone's home screen and works offline after the first visit.
+- **Online:** every change to `main` is tested and published by `.github/workflows/publish.yml`. The app can be added to a phone's home screen and works offline after the first visit.
 
 Checks: `npm test` and `npm run typecheck`. Run `npm run build` after a change to update `dist`.
 
