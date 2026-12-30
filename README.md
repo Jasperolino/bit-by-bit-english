@@ -1,0 +1,31 @@
+# Bit by Bit English
+
+An English course for complete beginners: 73 lessons in 6 levels, flashcards that repeat what you forget, quizzes, and progress tracking.
+Menus and translations: Spanish, Filipino, Portuguese, French, Indonesian, Arabic.
+
+## Use it
+
+- **Quickest:** run `npm install` and `npm run build` once, then double-click `dist/index.html`. The whole app is in that one file.
+- **For developers:** `npm install`, then `npm start` (finished app) or `npm run dev` (while editing).
+- **For everyone else:** upload the `dist` folder to any web host with https. It can then be added to a phone's home screen and works offline after the first visit.
+
+Checks: `npm test` and `npm run typecheck`. Run `npm run build` after a change to update `dist`.
+
+## Where things are
+
+| Folder | What is in it |
+| --- | --- |
+| `src/data` | All words, rules, stories, conversations and translations. Edit these to change what is taught. |
+| `src/data/curriculum.ts` | The order of the lessons, and the flashcards |
+| `src/lib` | Saving, progress, card repetition, question building, voice, reminders, menu texts |
+| `src/pages`, `src/components` | What you see on screen |
+| `tests` | Checks for the content and the learning logic |
+
+`npm test` finds many content mistakes, such as a missing translation or a question with two equal answers.
+
+## Good to know
+
+- Accounts and progress are saved in the browser on one device. There is no server. *Settings → Save a copy* moves progress to another device.
+- A password keeps other people on the same device out of an account in the app. It does not encrypt the saved data.
+- The voice comes from the device. If it has no English voice, the app shows the text instead.
+- Notifications appear only while the app is open. The calendar button in Settings makes a reminder that always works.

@@ -1,0 +1,10 @@
+{
+  "name": "Bit by Bit English",
+  "short_name": "Bit by Bit",
+  "description": "Learn English from the very first word, one small step at a time.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fd",
+  "theme_color": "#2347c5",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
