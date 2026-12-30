@@ -7,7 +7,7 @@ Menus and translations: Spanish, Filipino, Portuguese, French, Indonesian, Arabi
 
 ## Use it
 
-- **Quickest:** run `npm install` and `npm run build` once, then double-click `dist/index.html`. The whole app is in that one file.
+- **Quickest:** [download the app as one file](https://github.com/Jasperolino/bit-by-bit-english/releases/latest/download/bit-by-bit-english.html) and open it with a double click.
 - **For developers:** `npm install`, then `npm start` (finished app) or `npm run dev` (while editing).
 - **Online:** every change to `main` is tested and published by `.github/workflows/publish.yml`. The app can be added to a phone's home screen and works offline after the first visit.
 

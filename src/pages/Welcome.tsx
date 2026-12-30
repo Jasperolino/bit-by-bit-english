@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Eye, EyeOff, LockKeyhole, UserRound } from 'lucide-react';
+import { Download, Eye, EyeOff, LockKeyhole, UserRound } from 'lucide-react';
 import type { Lang } from '../types';
 import { Logo } from '../components/ui';
 import { LANGUAGES, text } from '../lib/i18n';
@@ -21,11 +21,17 @@ export function Welcome() {
     <div className="welcome">
       <header>
         <Logo />
-        {accounts.length > 0 && (
-          <a className="btn line" href="#/login">
-            Log in
+        <div className="actions">
+          <a className="btn line" href="#/download">
+            <Download aria-hidden />
+            Get the app
           </a>
-        )}
+          {accounts.length > 0 && (
+            <a className="btn line" href="#/login">
+              Log in
+            </a>
+          )}
+        </div>
       </header>
       <main>
         <section className="hero">

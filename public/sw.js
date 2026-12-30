@@ -1,6 +1,6 @@
 // Keeps a copy of the app so lessons work without internet.
-const CACHE = 'bitbybit-v1';
-const FILES = ['./', './icon.svg', './manifest.webmanifest'];
+const CACHE = 'bitbybit-v2';
+const FILES = ['./', './icon.svg', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));

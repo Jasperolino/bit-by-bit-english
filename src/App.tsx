@@ -9,6 +9,7 @@ import { useRoute } from './lib/router';
 import { stopSpeaking } from './lib/speech';
 import { useStore } from './lib/store';
 import { CardSession, CardsPage } from './pages/Flashcards';
+import { GetApp } from './pages/GetApp';
 import { Home } from './pages/Home';
 import { LessonPage } from './pages/LessonPage';
 import { LibraryPage, MorePage, Notebook, PathPage, ProgressPage, SearchPage } from './pages/Lists';
@@ -22,6 +23,7 @@ const kindOf = Object.fromEntries(Object.entries(KIND).map(([kind, k]) => [k.rou
 /** Pages without menus, so nothing takes attention away from the task. */
 function focusPage([page, a, b]: string[]): ReactNode {
   if (page === 'start') return <StartLevel />;
+  if (page === 'download') return <GetApp />;
   if (page === 'placement') return <Placement />;
   if (page === 'lesson') return <LessonPage id={a ?? ''} />;
   if (page === 'cards' && a) return <CardSession deck={a} />;
@@ -142,10 +144,11 @@ export function App() {
 
   if (!user) {
     if (route[0] === 'signup') return <SignUp key={route[1]} first={route[1]} />;
+    if (route[0] === 'download') return <GetApp />;
     if (route[0] === 'login') return <LogIn />;
     return <Welcome />;
   }
-  const focus = !user.ready && route[0] !== 'placement' ? <StartLevel /> : focusPage(route);
+  const focus = !user.ready && !['placement', 'download'].includes(route[0]) ? <StartLevel /> : focusPage(route);
   return (
     <>
       {notSaving && (

@@ -207,6 +207,15 @@ export function SettingsPage() {
       </section>
 
       <section className="panel">
+        <h2 dir="auto">{t('getApp')}</h2>
+        <p>Put it on your phone or computer, or download it as one file.</p>
+        <a className="btn line" href="#/download">
+          <Download aria-hidden />
+          {t('getApp')}
+        </a>
+      </section>
+
+      <section className="panel">
         <h2>My account</h2>
         <form
           className="field"

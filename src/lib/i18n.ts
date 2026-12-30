@@ -94,6 +94,9 @@ savedWord: In my notebook|En mi cuaderno|Nasa kuwaderno ko|No meu caderno|Dans m
 mark: Mark as difficult|Marcar como difícil|Markahan bilang mahirap|Marcar como difícil|Marquer comme difficile|Tandai sulit|ضع علامة صعب
 marked: Marked as difficult|Marcada como difícil|Minarkahang mahirap|Marcada como difícil|Marquée difficile|Ditandai sulit|معلّم كصعب
 tapCard: Tap the card to see the answer.|Toca la tarjeta para ver la respuesta.|I-tap ang card para makita ang sagot.|Toque no cartão para ver a resposta.|Touchez la carte pour voir la réponse.|Ketuk kartu untuk melihat jawaban.|اضغط على البطاقة لترى الإجابة.
+getApp: Get the app|Obtener la aplicación|Kunin ang app|Baixar o aplicativo|Obtenir l'application|Dapatkan aplikasi|احصل على التطبيق
+install: Install|Instalar|I-install|Instalar|Installer|Pasang|تثبيت
+downloadFile: Download the file|Descargar el archivo|I-download ang file|Baixar o arquivo|Télécharger le fichier|Unduh file|تنزيل الملف
 iSpeak: I speak|Yo hablo|Nagsasalita ako ng|Eu falo|Je parle|Saya berbicara|أتكلم
 yourName: Your name|Tu nombre|Ang pangalan mo|Seu nome|Votre nom|Nama Anda|اسمك
 password: Password|Contraseña|Password|Senha|Mot de passe|Kata sandi|كلمة المرور
